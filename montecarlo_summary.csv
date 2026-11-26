@@ -1,0 +1,9 @@
+scenario,type,runs,events,medianTDet_ms,p95TDet_ms,maxTDet_ms,firstCheck,rate,ciLow,ciHigh,t3Warnings,finalM3,sbwFallbackOrEmergency,bounded
+N1_50kmph,false alarm,100,0,NaN,NaN,NaN,-,0,0,0.0369948074760019,0,0,0,100
+N2_130kmph,false alarm,100,0,NaN,NaN,NaN,-,0,0,0.0369948074760019,0,0,0,100
+N3_80kmph,false alarm,100,0,NaN,NaN,NaN,-,0,0,0.0369948074760019,0,0,0,100
+N4_50kmph,false alarm,100,0,NaN,NaN,NaN,-,0,0,0.0369948074760019,0,0,0,100
+F3_50kmph,detection,100,100,109,509,610,C4:97 C4+C5:2 C5:1,1,0.963005192523998,1,0,100,0,100
+F3_130kmph,detection,100,100,109,509,610,C3:80 C3+C4:19 C4:1,1,0.963005192523998,1,0,100,0,100
+F4_50kmph,detection,100,100,702,908,1203,C5:100,1,0.963005192523998,1,0,100,0,100
+F4_130kmph,detection,100,100,707,909,1203,C5:100,1,0.963005192523998,1,0,100,0,100

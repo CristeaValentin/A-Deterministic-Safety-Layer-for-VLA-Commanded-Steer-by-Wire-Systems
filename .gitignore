@@ -1,0 +1,11 @@
+# Generated MATLAB / Simulink working files, not model sources
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.slx.original
+*.slx.r20??[ab]
+BACKUP_of_*.slx
+
+# New runs from the README. Results/ contains intentionally retained evidence.
+/reviewer-output/
